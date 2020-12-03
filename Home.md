@@ -6,17 +6,24 @@ Welcome to the major-jam-3 wiki!
 
 ## Controls
 ### Title Screen
-| Key(s) | Description |
-|-|-|
-|`space`|Play game|
+| Key(s)  | Description |
+| ------- | ----------- |
+| `space` | Play game   |
+| `esc`   | Exit game   |
 
 ### Game Screen
-| Key(s) | Description |
-|-|-|
-| `up/down`|control pink robot|
-|`w/s`| Control yellow robot|
-|`p`| Pause/unpause game |
-|`esc`|Quit game|
+| Key(s)    | Description          |
+| --------- | -------------------- |
+| `up/down` | Control pink robot   |
+| `w/s`     | Control yellow robot |
+| `p`       | Pause/unpause game   |
+| `esc`     | Exit game            |
+
+### Game Over Screen
+| Key(s)  | Description |
+| ------- | ----------- |
+| `r`     | Retry       |
+| `esc`   | Exit game   |
 
 ## Color Palette
 [WLK44 V2 PALETTE](https://lospec.com/palette-list/wlk44-v2)

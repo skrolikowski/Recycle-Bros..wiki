@@ -6,6 +6,14 @@ For example, on a Mac your save files will be store in:
 
 For **Recycle Bros.** we added a helper module named *Saver* to persist data across game sessions.
 
+#### Path variables
+
+| Name | Description |
+|-|-|
+| `{username}` | Your computer's user directory name. |
+| `{identity}` | Set in [conf.lua](https://love2d.org/wiki/Config_Files) |
+| `{filename}` | Set in the below example. |
+
 ## Usage
 **Step 1)** Load Binser and our _Saver_ module.
 ```lua

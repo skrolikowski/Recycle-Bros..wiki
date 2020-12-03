@@ -1,7 +1,21 @@
 Welcome to the major-jam-3 wiki!
 
+- [Controls](#controls)
 - [Formulas](#formulas)
 
+## Controls
+### Title Screen
+| Key(s) | Description |
+|-|-|
+|`space`|Play game|
+
+### Game Screen
+| Key(s) | Description |
+|-|-|
+| `up/down`|control pink robot|
+|`w/s`| Control yellow robot|
+|`p`| Pause/unpause game |
+|`esc`|Quit game|
 
 ## Formulas
 | Event | Description| Formula |

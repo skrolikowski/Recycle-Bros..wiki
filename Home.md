@@ -1,6 +1,7 @@
 Welcome to the major-jam-3 wiki!
 
 - [Controls](#controls)
+- [Color Palette](#color-palette)
 - [Formulas](#formulas)
 
 ## Controls
@@ -16,6 +17,11 @@ Welcome to the major-jam-3 wiki!
 |`w/s`| Control yellow robot|
 |`p`| Pause/unpause game |
 |`esc`|Quit game|
+
+## Color Palette
+[WLK44 V2 PALETTE](https://lospec.com/palette-list/wlk44-v2)
+
+![](https://lospec.com/palettes/wlk44-v2/db-analysis.png)
 
 ## Formulas
 | Event | Description| Formula |
